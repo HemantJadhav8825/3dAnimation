@@ -35,10 +35,9 @@ export const Scene2 = () => {
       
       <Text
         position={[0, 0, -10]}
-        fontSize={8}
+        fontSize={12}
         color="white"
         fontWeight="bold"
-        font="https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_eeA.woff"
       >
         TENSION
       </Text>
@@ -52,10 +51,9 @@ export const Scene2 = () => {
             (Math.random() - 0.5) * 60,
             (Math.random() - 0.5) * 100
           ]}
-          fontSize={Math.random() * 0.5}
+          fontSize={Math.random() * 0.8}
           color={i % 2 === 0 ? "red" : "white"}
-          fillOpacity={0.7}
-          font="https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_eeA.woff"
+          fillOpacity={0.8}
         >
           {(Math.random() * 10000).toFixed(0)}
         </Text>

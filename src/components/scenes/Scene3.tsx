@@ -28,7 +28,6 @@ export const Scene3 = () => {
         position={[0, 6, -5]}
         fontSize={4}
         color="cyan"
-        font="https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_eeA.woff"
       >
         RELEASE
       </Text>

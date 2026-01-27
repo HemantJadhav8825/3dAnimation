@@ -18,30 +18,28 @@ export const Scene1 = () => {
 
   return (
     <group ref={group}>
-      <Text
-        position={[0, 0, 0]}
-        fontSize={2}
-        color="white"
-        anchorX="center"
-        anchorY="middle"
-        font="https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_eeA.woff"
-      >
+        <Text
+          position={[0, 0, 0]}
+          fontSize={2}
+          color="white"
+          anchorX="center"
+          anchorY="middle"
+        >
         CURIOSITY
       </Text>
       {/* Dense typographic noise around - 100 elements */}
       {[...Array(100)].map((_, i) => (
-          <Text
-            key={i}
-            position={[
-              (Math.random() - 0.5) * 60,
-              (Math.random() - 0.5) * 60,
-              (Math.random() - 0.5) * 100
-            ]}
-            fontSize={Math.random() * 0.5}
-            color={i % 2 === 0 ? "red" : "white"}
-            fillOpacity={0.7}
-            font="https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_eeA.woff"
-          >
+        <Text
+          key={i}
+          position={[
+            (Math.random() - 0.5) * 40,
+            (Math.random() - 0.5) * 40,
+            (Math.random() - 0.5) * 30 - 15
+          ]}
+          fontSize={Math.random() * 0.5 + 0.1}
+          color={i % 5 === 0 ? "white" : "gray"}
+          fillOpacity={0.2}
+        >
           {Math.random().toString(36).substring(7).toUpperCase()}
         </Text>
       ))}
